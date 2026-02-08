@@ -1,0 +1,8 @@
+{
+  "name": "SmartStudy Pro",
+  "description": "A professional AI-powered tutor for Indian students (Class 7-12), offering step-by-step solutions, exam-ready answers, and practice questions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
